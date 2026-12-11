@@ -24,7 +24,20 @@ openssl rand -base64 2048 > vault.pass
 
 ```
 ansible-vault create group_vars/all/pass.yml --vault-password-file vault.pass
+add access & secret key to vault file
 ```
+
+3. Run the playbook to create EC2 instance
+
+```
+ansible-playbook -i inventry.ini variable-playmbook.yml --vault-password-file ~/.vault.pass
+```
+
+
+
+
+
+
 
 
 
