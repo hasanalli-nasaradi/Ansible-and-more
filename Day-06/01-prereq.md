@@ -31,6 +31,12 @@ add access & secret key to vault file
 
 ```
 ansible-playbook -i inventry.ini variable-playmbook.yml --vault-password-file ~/.vault.pass
+
+```
+```
+ansible-playbook -i inventry.ini variable-playmbook.yml --vault-password-file ~/.vault.pass -e type=32
+.small
+
 ```
 
 
